@@ -3,7 +3,7 @@
 from mcp_server_nmap import mcp
 
 
-def main():
+def main() -> None:
     mcp.run()
 
 
