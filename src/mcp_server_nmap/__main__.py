@@ -2,5 +2,10 @@
 
 from mcp_server_nmap import mcp
 
-if __name__ == "__main__":
+
+def main():
     mcp.run()
+
+
+if __name__ == "__main__":
+    main()
